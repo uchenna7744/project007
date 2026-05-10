@@ -1,0 +1,540 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+.ozy{
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px;
+}
+.menu{
+    display: none;
+}
+.hero-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 2px solid; */
+    height: 100px;
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+}
+nav ul li{
+    color:gray ;
+}
+.hero-btn{
+    background-color: white;
+    color: gray;
+    width: 70px;
+    border-radius: 10px;
+    border: none;
+}
+.hero-btns{
+    background-color: rgba(9, 151, 151, 0.856);
+    color: white;
+    width: 90px;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+}
+                               /* second area */
+.direction{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 0 10px;
+    color: gray;
+}
+.direction img{
+    margin-top: 5px;
+}
+.area{
+    max-width: 100%;
+    height: fit-content;
+}
+.second-container{
+     max-width: 100%;
+    background-image: url(./photos/download\ \(18\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: fit-content;
+    padding: 80px 20px;
+    margin-bottom: 200px;
+}
+.second-first{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.second-head h1{
+    font-size: 50px;
+    text-align: center;
+    color: white;
+}
+.second-head p{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: lighter;
+}
+        /* second last */
+.second-last{
+    width: 100%;
+    transform: translateY(200px);
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 3px 9px 9px rgba(207, 204, 204, 0.507);
+    padding: 20px;
+}
+.second-last1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.second-last1 ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.second-last2 ul{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+.second-last3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+.second-btn,
+.second-btns{
+    flex: 1 1 120px; /* makes them responsive */
+    height: 35px;
+     border-radius: 10px;
+}
+.second-btn{
+    border: none;
+}
+.second-btns{
+    background-color: aqua;
+    border: none;
+}
+                      /* third area */
+.third-container{
+    width: 100%;
+    height: fit-content;
+    padding: 40px ;
+   
+}
+.third-first{
+    padding: 20px;
+    height: fit-content;
+}
+.third-first1{
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 15px;
+    height: fit-content;
+}
+.third-first1 p{
+    color: gray;
+}
+.third-first1 h1{
+    font-size: 37px;
+    margin-bottom: 10px;
+}
+      /* down */
+.third-first2{
+    
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+.third-card{
+    height: 350px;
+    width: 290px;
+    padding: 2px 5px;
+    padding-bottom: 3px;
+    border-radius: 15px;
+    position: relative;
+}
+.third-carde{
+    width: 100%;
+    height:250px ;
+    border-radius: 15px;
+}
+.third-carde img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.third-move{
+    position: absolute;
+    height: fit-content;
+    width: 78px;
+    padding: 0 5px;
+    z-index: 11;
+    top: 5px;
+    right: 5px;
+    border-radius: 20px;
+    background-color: white;
+}
+.third-move h3{
+    font-size: 15px;
+}
+.third-card h4{
+   
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+.third-btn{
+    width: fit-content;
+    height: 30px;
+    border: none;
+    border-radius: 7px;
+     display: flex;
+    
+    align-items: center; 
+     gap: 0 5px;
+     color: grey;
+} 
+                  /* fourth area */
+.fourth-container{
+    width: 100%;
+}
+.fourth-first{
+    padding: 20px;
+    height: fit-content;
+}
+.fourth-head{
+    text-align: center;
+    margin-bottom: 45px;
+}
+.fourth-head h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.fourth-head p{
+    font-size: 24px;
+    font-weight: lighter;
+}
+.fourth-flex{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-grow: 1;
+    padding: 10px;
+    justify-content: space-between;
+    height: fit-content;
+
+}
+.rebond{
+    width: 500px;
+    height: 500px;
+}
+.rebond img{
+    width: 100%;
+    height: 100%;
+}
+.gat{
+    margin-bottom: 30px;
+}
+.fourth-flex1{
+    height: 500px;
+    padding: 10px;
+    max-width: 500px;
+    flex-grow: 1;
+}
+.color1{
+    background-color: rgba(10, 124, 158, 0.568);
+    height: fit-content;
+    width: 30px;
+    padding:0 5px ;
+    border-radius: 5px;
+    color: white;
+}
+.color2{
+    background-color: rgba(104, 14, 168, 0.438);
+    height: fit-content;
+    width: 30px;
+    padding:0 5px ;
+    border-radius: 5px;
+    color: white;
+}
+.color3{
+    background-color: rgba(11, 226, 11, 0.842);
+    height: fit-content;
+    width: 30px;
+    padding:0 5px ;
+    border-radius: 5px;
+    color: white;
+}
+.color4{
+    width: 150px;
+    border: none;
+    background-color: aqua;
+    height: 35px;
+    border-radius: 10px;
+    color: white;
+    transform: translateY(20px);
+}
+.fourth-flex2{
+    width: 400px;
+    position: relative;
+    /* border: 2px solid blue; */
+    border-radius: 20px;
+    box-shadow: 4px 4px 10px rgba(235, 231, 231, 0.562);
+}
+.fourth-flex2 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.fourth-card{
+    width: 180px;
+    height: 70px;
+    background-color: white;
+    border-radius: 10px;
+    z-index: 12;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0 12px;
+    box-shadow: 4px 6px 10px rgba(0, 0, 0, 0.205);
+}
+.fourth-image{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.fourth-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.one{
+    position: absolute;
+     transform: translateX(-90px);
+     top: 70px;
+}
+.two{
+    position: absolute;
+     transform: translateX(-90px);
+     bottom:70px;
+}
+.three{
+    position: absolute;
+     transform: translateX(290px);
+     bottom:350px;
+}
+              /* fifth area */
+.fifth-container{
+    width: 100%;
+    /* height: 100vh; */
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.fifth-first{
+    /* border: 2px solid; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px 0;
+}
+.fifth-head1{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 50px;
+}
+.fifth-head1e{
+    display: flex;
+    gap: 0  10px;
+    flex-grow: 1;
+}
+.fifth-head1e h4{
+    height: fit-content;
+    font-size: 12px;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    padding:5px  ;
+    color: grey;
+    border-radius: 10px;
+    background-color: rgba(177, 172, 172, 0.144);
+    cursor: pointer;
+    box-shadow: 2px 3px 5px rgba(85, 78, 78, 0.185);
+}
+.fifth-head1e h4:hover{
+    background-color: black;
+    color: white;
+}
+.fifth-btn{
+    height: fit-content;
+    width: fit-content;
+    border-radius: 10px;
+     padding:6px  10px;
+    background-color:rgba(177, 172, 172, 0.144);
+     cursor: pointer;
+     box-shadow: 2px 3px 5px rgba(85, 78, 78, 0.185);
+}
+      /* down */
+.fifth-head2{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 60px 40px;
+    flex-wrap: wrap;
+    flex-grow: 1;
+    gap: 40px;
+    /* border: 2px solid; */
+}
+.prob p{
+    margin-left: 190px;
+}
+.fifth-btns{
+    color: black;
+    width: fit-content;
+    font-weight: bolder;
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px 8px;
+    border:2px solid grey;
+    text-align: center;
+}
+.but{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+              /* sixth area */
+.sixth-container{
+    width: 100%;
+}      
+.sixth-first{
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 25px 0;
+    padding:20px;
+}     
+.sixth-cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    flex-grow: 1;
+}
+.sixth-card{
+    height: 350px;
+    width: 290px;
+    padding: 10px;
+    border: 3px dashed;
+    text-align: center;
+}
+.imageholder{
+    width: 100%;
+    height:290px ;
+}
+.imageholder img{
+    width:100% ;
+    height:100% ;
+    object-fit: cover;
+}
+.sixth-arrow{
+    display: flex;
+    gap: 0 28px;
+}
+.arrow{
+    cursor: pointer;
+     padding:  5px;
+     border-radius: 50%;
+}
+.arrow:hover{
+    border: 2px solid grey;
+}
+                 /* footer */
+.last-contain{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px 0;
+}
+footer{
+    padding: 60px 40px;
+    width: 100%;
+}
+.last-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px 10px;
+    text-align: center;
+}
+.last-vidoe{
+    padding: 20px 5px;
+}
+.last-vidoe iframe{
+    width: 100%;
+    height: 500px;
+}
+.foot-line{
+    border: 1px solid grey;
+}
+.icons{
+    display: flex;
+    gap: 0 10px;
+    align-items: center;
+}
+.divider{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.divider h4{
+    color: gray;
+}
+.main-foot{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap:  30px;
+}
+.divider input{
+    width: 190px;
+    outline: none;
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 4px 4px 8px rgba(224, 217, 217, 0.733);
+}
+.divider input::placeholder{
+    padding: 10px;
+}
